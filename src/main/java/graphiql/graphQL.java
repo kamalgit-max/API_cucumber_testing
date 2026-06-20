@@ -16,6 +16,7 @@ import static io.restassured.RestAssured.given;
 public class graphQL {
 
     static PrintStream ps;
+    static PrintStream ps1;
 
     public static void main(String[] args) throws FileNotFoundException {
 
