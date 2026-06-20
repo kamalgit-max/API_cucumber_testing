@@ -44,7 +44,7 @@ public class utility {
 
     public static String baseurlreturn() throws IOException
     {
-        FileInputStream fis = new FileInputStream(new File("C:\\Users\\kamal\\Downloads\\APITESTING_CUCUMBER\\config.properties"));
+        FileInputStream fis = new FileInputStream(new File("D:\\APITESTING_CUCUMBER\\config.properties"));
         Properties prop = new Properties();
         prop.load(fis);
         return prop.getProperty("baseurl");

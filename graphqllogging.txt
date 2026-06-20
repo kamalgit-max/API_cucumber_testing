@@ -1,0 +1,124 @@
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/gq/graphql
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=Application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "query": "query ($locationid: Int!, $charid: Int!, $epiid: Int!) {\n  location(locationId: $locationid) {\n    name\n    type\n    dimension\n    residents {\n      name\n      type\n    }\n  }\n  character(characterId: $charid) {\n    location {\n      name\n    }\n    name\n    gender\n    status\n  }\n  episode(episodeId: $epiid) {\n    name\n    air_date\n  }\n}\n",
+    "variables": {
+        "locationid": 33627,
+        "charid": 24820,
+        "epiid": 22715
+    }
+}
+HTTP/1.1 200 OK
+Date: Sat, 20 Jun 2026 10:57:56 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Cross-Origin-Embedder-Policy: require-corp
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+Origin-Agent-Cluster: ?1
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Content-Type: application/json; charset=utf-8
+Content-Length: 279
+ETag: W/"117-A5Mtm6zGFVr7FRc2gNwpzcgxskE"
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "data": {
+        "location": {
+            "name": "India",
+            "type": "SouthIndia",
+            "dimension": "2345.789",
+            "residents": [
+                {
+                    "name": "kamal",
+                    "type": "alive"
+                }
+            ]
+        },
+        "character": {
+            "location": {
+                "name": "India"
+            },
+            "name": "kamal",
+            "gender": "Male",
+            "status": "unmarried"
+        },
+        "episode": {
+            "name": "demon slayer",
+            "air_date": "10/02/2027"
+        }
+    }
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/gq/graphql
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=Application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "query": "mutation($locationname:String!,$charactername:String!,$episodename:String!) {\n  createLocation(location: {name: $locationname, type: \"SouthIndia\", dimension: \"2345.897\"}) {\n    id\n  }\n  \n createCharacter(character: {name:$charactername,type:\"alive\",status:\"unmarried\",species:\"human\",gender:\"Male\",image:\"jpeg\",originId:33628,locationId:33628}){\n  id\n} \n  \n  createEpisode(episode:{name:$episodename,air_date:\"10/02/2028\",episode:\"finding muzan part2\"}){\n    id\n  }\n  \n}\n",
+    "variables": {
+        "locationname": "canada",
+        "charactername": "dani daniesl",
+        "episodename": "Spiderman2"
+    }
+}
+HTTP/1.1 200 OK
+Date: Sat, 20 Jun 2026 10:57:56 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Cross-Origin-Embedder-Policy: require-corp
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+Origin-Agent-Cluster: ?1
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Content-Type: application/json; charset=utf-8
+Content-Length: 100
+ETag: W/"64-cubhYXjDl/92g7Qy6qugeGj6PHk"
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "data": {
+        "createLocation": {
+            "id": 33634
+        },
+        "createCharacter": {
+            "id": 24827
+        },
+        "createEpisode": {
+            "id": 22722
+        }
+    }
+}
