@@ -1,0 +1,314 @@
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "userEmail": "vegeta123@gmail.com",
+    "userPassword": "Vegeta@kamal123"
+}
+HTTP/1.1 200 OK
+Date: Sat, 20 Jun 2026 04:49:50 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 358
+ETag: W/"166-eVhRSKQ8V0S0G0tXphI5MUDYzhA"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTI5OGU1YjE3ZWUzZTc4YmFjZjgyYTgiLCJ1c2VyRW1haWwiOiJ2ZWdldGExMjNAZ21haWwuY29tIiwidXNlck1vYmlsZSI6NDU2Nzg5MDEyMywidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc4MTkzMDk5MCwiZXhwIjoxODEzNDg4NTkwfQ.DSljI-J8H54ttbevipBA-izdOjNjcv97jxH1dQQ0BOg",
+    "userId": "6a298e5b17ee3e78bacf82a8",
+    "message": "Login Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/get-all-products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTI5OGU1YjE3ZWUzZTc4YmFjZjgyYTgiLCJ1c2VyRW1haWwiOiJ2ZWdldGExMjNAZ21haWwuY29tIiwidXNlck1vYmlsZSI6NDU2Nzg5MDEyMywidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc4MTkzMDk5MCwiZXhwIjoxODEzNDg4NTkwfQ.DSljI-J8H54ttbevipBA-izdOjNjcv97jxH1dQQ0BOg
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 20 Jun 2026 04:49:50 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+ETag: W/"4f3-26kMqY7pUpJNt+L2kdulernqcII"
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Transfer-Encoding: chunked
+
+{
+    "data": [
+        {
+            "_id": "6960eae1c941646b7a8b3ed3",
+            "productName": "ADIDAS ORIGINAL",
+            "productCategory": "electronics",
+            "productSubCategory": "mobiles",
+            "productPrice": 11500,
+            "productDescription": "Apple phone",
+            "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959265156.jpg",
+            "productRating": "0",
+            "productTotalOrders": "0",
+            "productStatus": true,
+            "productFor": "women",
+            "productAddedBy": "admin",
+            "__v": 0
+        },
+        {
+            "_id": "6960eac0c941646b7a8b3e68",
+            "productName": "ZARA COAT 3",
+            "productCategory": "electronics",
+            "productSubCategory": "mobiles",
+            "productPrice": 11500,
+            "productDescription": "Apple phone",
+            "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959232316.jpeg",
+            "productRating": "0",
+            "productTotalOrders": "0",
+            "productStatus": true,
+            "productFor": "women",
+            "productAddedBy": "admin",
+            "__v": 0
+        },
+        {
+            "_id": "6960ea76c941646b7a8b3dd5",
+            "productName": "iphone 13 pro",
+            "productCategory": "electronics",
+            "productSubCategory": "mobiles",
+            "productPrice": 55000,
+            "productDescription": "Apple phone",
+            "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959158182.jpg",
+            "productRating": "0",
+            "productTotalOrders": "0",
+            "productStatus": true,
+            "productFor": "women",
+            "productAddedBy": "admin",
+            "__v": 0
+        }
+    ],
+    "count": 3,
+    "message": "All Products fetched Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/get-all-products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTI5OGU1YjE3ZWUzZTc4YmFjZjgyYTgiLCJ1c2VyRW1haWwiOiJ2ZWdldGExMjNAZ21haWwuY29tIiwidXNlck1vYmlsZSI6NDU2Nzg5MDEyMywidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc4MTkzMDk5MCwiZXhwIjoxODEzNDg4NTkwfQ.DSljI-J8H54ttbevipBA-izdOjNjcv97jxH1dQQ0BOg
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 20 Jun 2026 04:49:50 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+ETag: W/"4f3-26kMqY7pUpJNt+L2kdulernqcII"
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Transfer-Encoding: chunked
+
+{
+    "data": [
+        {
+            "_id": "6960eae1c941646b7a8b3ed3",
+            "productName": "ADIDAS ORIGINAL",
+            "productCategory": "electronics",
+            "productSubCategory": "mobiles",
+            "productPrice": 11500,
+            "productDescription": "Apple phone",
+            "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959265156.jpg",
+            "productRating": "0",
+            "productTotalOrders": "0",
+            "productStatus": true,
+            "productFor": "women",
+            "productAddedBy": "admin",
+            "__v": 0
+        },
+        {
+            "_id": "6960eac0c941646b7a8b3e68",
+            "productName": "ZARA COAT 3",
+            "productCategory": "electronics",
+            "productSubCategory": "mobiles",
+            "productPrice": 11500,
+            "productDescription": "Apple phone",
+            "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959232316.jpeg",
+            "productRating": "0",
+            "productTotalOrders": "0",
+            "productStatus": true,
+            "productFor": "women",
+            "productAddedBy": "admin",
+            "__v": 0
+        },
+        {
+            "_id": "6960ea76c941646b7a8b3dd5",
+            "productName": "iphone 13 pro",
+            "productCategory": "electronics",
+            "productSubCategory": "mobiles",
+            "productPrice": 55000,
+            "productDescription": "Apple phone",
+            "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959158182.jpg",
+            "productRating": "0",
+            "productTotalOrders": "0",
+            "productStatus": true,
+            "productFor": "women",
+            "productAddedBy": "admin",
+            "__v": 0
+        }
+    ],
+    "count": 3,
+    "message": "All Products fetched Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/create-order
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTI5OGU1YjE3ZWUzZTc4YmFjZjgyYTgiLCJ1c2VyRW1haWwiOiJ2ZWdldGExMjNAZ21haWwuY29tIiwidXNlck1vYmlsZSI6NDU2Nzg5MDEyMywidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc4MTkzMDk5MCwiZXhwIjoxODEzNDg4NTkwfQ.DSljI-J8H54ttbevipBA-izdOjNjcv97jxH1dQQ0BOg
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "orders": [
+        {
+            "country": "India",
+            "productOrderedId": "6960ea76c941646b7a8b3dd5"
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Date: Sat, 20 Jun 2026 04:49:51 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 123
+ETag: W/"7b-Iv7PpNWSRg7In94AesgUgF4xWrs"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "orders": [
+        "6a361bef17ee3e78baef31c6"
+    ],
+    "productOrderId": [
+        "6960ea76c941646b7a8b3dd5"
+    ],
+    "message": "Order Placed Successfully"
+}
+Request method:	GET
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/get-orders-details?id=6a361bef17ee3e78baef31c6
+Proxy:			<none>
+Request params:	<none>
+Query params:	id=6a361bef17ee3e78baef31c6
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTI5OGU1YjE3ZWUzZTc4YmFjZjgyYTgiLCJ1c2VyRW1haWwiOiJ2ZWdldGExMjNAZ21haWwuY29tIiwidXNlck1vYmlsZSI6NDU2Nzg5MDEyMywidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc4MTkzMDk5MCwiZXhwIjoxODEzNDg4NTkwfQ.DSljI-J8H54ttbevipBA-izdOjNjcv97jxH1dQQ0BOg
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 20 Jun 2026 04:49:51 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 421
+ETag: W/"1a5-b+9MfvS5d55B+1mgoqZ6WYEEItM"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "data": {
+        "_id": "6a361bef17ee3e78baef31c6",
+        "orderById": "6a298e5b17ee3e78bacf82a8",
+        "orderBy": "vegeta123@gmail.com",
+        "productOrderedId": "6960ea76c941646b7a8b3dd5",
+        "productName": "iphone 13 pro",
+        "country": "India",
+        "productDescription": "Apple phone",
+        "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1767959158182.jpg",
+        "orderPrice": "55000",
+        "__v": 0
+    },
+    "message": "Orders fetched for customer Successfully"
+}
